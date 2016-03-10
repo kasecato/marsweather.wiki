@@ -1,4 +1,4 @@
-# GitHub
+# GitHub x IntelliJ IDEA
 
 <a href="http://kik.xii.jp/archives/179">
 ![http://kik.xii.jp/wp/wp-content/uploads/2012/07/github2.png](http://kik.xii.jp/wp/wp-content/uploads/2012/07/github2.png)
