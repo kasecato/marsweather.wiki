@@ -34,6 +34,8 @@
 
 ### Pull (upstream/master -> local/master)
 * IntelliJ IDEA > VCS > Git > `Pull`
+  * Remote: `upstream`
+  * Branches to merge: `upstream/master`
 
 ### Push (local/master -> origin/master)
 * IntelliJ IDEA > VCS > Git > `Push`
@@ -43,6 +45,8 @@
 
 ### Rebase Branch (local/master -> local/branch)
 * IntelliJ IDEA > VCS > Git > `Rebase`
+  * Branch: `local/branch`
+  * Onto: `refs/heads/master`
 
 ### Push (local/branch -> origin/branch)
 * IntelliJ IDEA > VCS > Git > `Push`
